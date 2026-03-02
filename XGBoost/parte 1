@@ -1,0 +1,148 @@
+New data.
+
+
+My quality metrics:
+
+
+#Measuring Goodness of fit in Training data
+from sklearn import metrics
+print('R2 Value (Training data):',metrics.r2_score(y_train,  
+XGB.predict(X_train)))
+
+#Measuring accuracy on Testing Data
+print('Accuracy (Test data) %',100 - (np.mean(np.abs((y_test -  
+prediction) / y_test)) * 100))
+print('Accuracy (Test data)',(np.mean(np.abs((y_test - prediction) /  
+y_test))))
+
+
+
+
+
+
+Daniele Carnevale <daniele.carnevale@edu.unige.it> ha scritto:
+
+> Ciao Joel. Si domani sono in ufficio. Ok la provo e domani vediamo  
+> insieme i risultati
+>
+> Joel Enrique Guerrero Rivas <Joel.Enrique.GuerreroRivas@unige.it> ha scritto:
+>
+>> Ciao Daniele,
+>>
+>> Ci sei in ufficio domani?
+>> Hai tempo per un quick chat?
+>>
+>> Si stai usando sklearn prova la funzione
+>>
+>> accuracy_score(y_test, predictions)
+>>
+>> per vedere la accurateza del modelo, 1 vuol dire 100% accurateza.
+>>
+>>
+>> JG
+>>
+>> Daniele Carnevale <daniele.carnevale@edu.unige.it> ha scritto:
+>>
+>>> No ho sbagliato. Ecco quelli giusti....
+>>>
+>>>     Errors obj_fn_1 2
+>>> MAE        0.165333
+>>> MSE        0.042699
+>>> RMSE       0.206637
+>>> R2        -0.058410
+>>>
+>>> Daniele Carnevale <daniele.carnevale@edu.unige.it> ha scritto:
+>>>
+>>>> Errors obj_fn_1
+>>>> MAE          0.240139
+>>>> MSE          0.310350
+>>>> RMSE         0.557091
+>>>> R2           0.226284
+>>>>
+>>>>
+>>>> Questi errori qui sotto sono valutati con sul primo dataset che  
+>>>> mi hai inviato.
+>>>>    Errors obj_fn_1 2
+>>>> MAE            0.097323
+>>>> MSE            0.076378
+>>>> RMSE           0.276366
+>>>> R2             0.846089
+>>>>
+>>>>
+>>>> Done
+>>>>
+>>>>
+>>>>
+>>>> Joel Enrique Guerrero Rivas <Joel.Enrique.GuerreroRivas@unige.it>  
+>>>> ha scritto:
+>>>>
+>>>>> Forse questi dati sono piu belli, steso fomrato, piu dati.
+>>>>>
+>>>>> Ma attenzione i row dove obj_fn_1, obj_fn_2, obj_fn_3 sono  
+>>>>> uguale a 1, gli devi cancellare del databrame.
+>>>>> In fatti, quelli row sono i punti che dobbiamo validare con il modelo.
+>>>>>
+>>>>>
+>>>>> jg
+>>>>>
+>>>>>
+>>>>> Daniele Carnevale <daniele.carnevale@edu.unige.it> ha scritto:
+>>>>>
+>>>>>> Ecco lo script
+>>>>>>
+>>>>>> Joel Enrique Guerrero Rivas  
+>>>>>> <Joel.Enrique.GuerreroRivas@unige.it> ha scritto:
+>>>>>>
+>>>>>>> Ciao,\
+>>>>>>>
+>>>>>>> Hai aggiornamenti?
+>>>>>>>
+>>>>>>>
+>>>>>>> Joel
+>>>>>>>
+>>>>>>>
+>>>>>>> Daniele Carnevale <daniele.carnevale@edu.unige.it> ha scritto:
+>>>>>>>
+>>>>>>>> Ciao Joel
+>>>>>>>>
+>>>>>>>> Ho installato Dakota con conda e ho provato a fare un test di  
+>>>>>>>> kriging. Ho seguito i tuoi script che mi avevi mandato e le  
+>>>>>>>> guide ma non riesco a capire come passare i dati x,y,errore.
+>>>>>>>>
+>>>>>>>> La cartella su cui sto facendo il test contiene solo  
+>>>>>>>> branin_table.spd, data_krg_df.csv (quello che ti avevo  
+>>>>>>>> mandato la prima volta) e un file test.spk che ti allego.
+>>>>>>>>
+>>>>>>>> Se hai tempo puoi inviarmi il file test.spk con dei commenti  
+>>>>>>>> su come fare il run?
+>>>>>>>>
+>>>>>>>> E un'ultima cosa. La griglia interpolata che ottengo è basata  
+>>>>>>>> su dei parametri di kriging (range, nugget, sill, etc) che  
+>>>>>>>> sono già ottimizzati sui dati giusto? In quanto nel tuo  
+>>>>>>>> script vedo che c'è optimization_method = local
+>>>>>>>> , ma sono possibili altri metodi (vedi:  
+>>>>>>>> https://dakota.sandia.gov/sites/default/files/docs/6.17.0-release/user-html/usingdakota/reference/model-surrogate-global-gaussian_process-surfpack.html?highlight=surfpack)
+>>>>>>>>
+>>>>>>>> Ti ringrazio ancora e a presto
+>>>>>>>>
+>>>>>>>> Daniele
+>>>>>>>>
+>>>>>>>>
+>>>>>>>>
+>>>>>>>>
+>>>>>>>> Joel Enrique Guerrero Rivas  
+>>>>>>>> <Joel.Enrique.GuerreroRivas@unige.it> ha scritto:
+>>>>>>>>
+>>>>>>>>> ecco la teoria del kriging che uso io
+>>>>>>>>>
+>>>>>>>>>
+>>>>>>>>> https://dakota.sandia.gov/sites/default/files/docs/6.17.0-release/user-html/usingdakota/theory/surrogates.html
+>>>>>>>>>
+>>>>>>>>>
+>>>>>>>>>
+>>>>>>>>>
+>>>>>>>>> Daniele Carnevale <daniele.carnevale@edu.unige.it> ha scritto:
+>>>>>>>>>
+>>>>>>>>>> Ecco il dataset. Grazie ancora.
+
+
